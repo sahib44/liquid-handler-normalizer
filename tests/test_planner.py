@@ -1,3 +1,4 @@
+import csv
 from pathlib import Path
 
 import pytest
@@ -163,18 +164,58 @@ def test_worklist_csv_lists_every_sample_including_flagged(demo_outputs):
 def test_strict_mode_fails_when_samples_are_flagged(tmp_path):
     code = planner.main([str(DEMO_SHEET), "--out-dir", str(tmp_path), "--strict"])
     assert code == 1
+    assert (tmp_path / "worklist_run.csv").exists()
+    assert (tmp_path / "protocol_run.py").exists()
 
 
 def test_bad_sheet_exits_with_code_2(tmp_path):
     path = write_sheet(tmp_path, "sample_id,source_well,concentration_ng_ul\nS1,Z9,20\n")
     assert planner.main([str(path), "--out-dir", str(tmp_path)]) == 2
+    assert set(tmp_path.iterdir()) == {path}
+
+
+def test_demo_artifacts_match_fresh_export(tmp_path):
+    assert planner.main([str(DEMO_SHEET), "--name", "demo", "--out-dir", str(tmp_path)]) == 0
+    for name in ("worklist_demo.csv", "protocol_demo.py"):
+        assert (tmp_path / name).read_bytes() == (DEMO_SHEET.parent / name).read_bytes()
+
+
+def test_demo_reconciles_every_input_with_worklist_and_protocol(demo_outputs):
+    worklist, protocol = demo_outputs
+    with DEMO_SHEET.open(newline="") as handle:
+        inputs = list(csv.DictReader(handle))
+    with worklist.open(newline="") as handle:
+        rows = list(csv.DictReader(handle))
+    assert [(r["sample_id"], r["source_well"]) for r in rows] == [
+        (r["sample_id"], r["source_well"]) for r in inputs
+    ]
+    assert {r["sample_id"]: r["status"] for r in rows if r["status"] != OK} == {
+        "DEMO-007": TOO_DILUTE,
+        "DEMO-008": TOO_CONCENTRATED,
+        "DEMO-010": NO_CONCENTRATION,
+        "DEMO-015": LOW_SOURCE_VOLUME,
+    }
+    transfers = planner.extract_run(protocol.read_text())["transfers"]
+    assert [(t["sample_id"], t["source_well"], t["dest_well"]) for t in transfers] == [
+        (r["sample_id"], r["source_well"], r["source_well"]) for r in rows if r["status"] == OK
+    ]
+
+
+def test_demo_summary_matches_reported_totals():
+    transfers = planner.plan_normalization(planner.load_samples(DEMO_SHEET), 10, 50)
+    summary = planner.summarize(transfers)
+    assert summary["samples"] == 16
+    assert summary["ready"] == 12
+    assert len(summary["flagged"]) == 4
+    assert summary["total_diluent_ul"] == 369.32
+    assert summary["tips_needed"] == 14
 
 
 # ---- run it in the Opentrons simulator --------------------------------------------------
-simulate = pytest.importorskip("opentrons.simulate")
-
-
 def run_in_simulator(protocol_path):
+    pytest.importorskip("opentrons")
+    from opentrons import simulate
+
     with open(protocol_path) as handle:
         runlog, _ = simulate.simulate(handle, file_name=str(protocol_path))
     return simulate.format_runlog(runlog)

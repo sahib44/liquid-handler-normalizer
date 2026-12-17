@@ -1,0 +1,31 @@
+name: Planner and OT-2 simulation
+
+on: [push, pull_request, workflow_dispatch]
+
+permissions:
+  contents: read
+
+jobs:
+  test:
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+          cache: pip
+      - name: Run planner tests without the simulator
+        run: |
+          python -m pip install pytest
+          python -m pytest -q -rs
+      - name: Test with the pinned Opentrons simulator
+        run: |
+          python -m pip install -r requirements.txt
+          python -m pip check
+          python -c "from opentrons import simulate"
+          python -m pytest -v
+      - name: Compare the simulated run with the published log
+        run: |
+          opentrons_simulate examples/protocol_demo.py > "$RUNNER_TEMP/simulation_log.txt"
+          diff -u examples/simulation_log.txt "$RUNNER_TEMP/simulation_log.txt"
