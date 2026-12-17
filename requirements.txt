@@ -1,0 +1,2 @@
+opentrons==8.8.2
+pytest

@@ -1,0 +1,196 @@
+Run 'demo' | target 10.0 ng/uL in 50.0 uL | 12 samples | sample sheet SHA-256 3aca801755f92b91ee1865a78b586a3f7cd6f522b87aec013d37f3ef7c33c971
+Dispensing diluent into 9 wells with p300
+Picking up tip from A1 of Opentrons OT-2 96 Tip Rack 300 µL on slot 1
+Transferring 38.24 from A1 of Diluent reservoir on slot 5 to A1 of Normalized plate on slot 3
+	Aspirating 38.24 uL from A1 of Diluent reservoir on slot 5 at 92.86 uL/sec
+	Dispensing 38.24 uL into A1 of Normalized plate on slot 3 at 92.86 uL/sec
+Transferring 44.32 from A1 of Diluent reservoir on slot 5 to B1 of Normalized plate on slot 3
+	Aspirating 44.32 uL from A1 of Diluent reservoir on slot 5 at 92.86 uL/sec
+	Dispensing 44.32 uL into B1 of Normalized plate on slot 3 at 92.86 uL/sec
+Transferring 45.85 from A1 of Diluent reservoir on slot 5 to D1 of Normalized plate on slot 3
+	Aspirating 45.85 uL from A1 of Diluent reservoir on slot 5 at 92.86 uL/sec
+	Dispensing 45.85 uL into D1 of Normalized plate on slot 3 at 92.86 uL/sec
+Transferring 42.15 from A1 of Diluent reservoir on slot 5 to F1 of Normalized plate on slot 3
+	Aspirating 42.15 uL from A1 of Diluent reservoir on slot 5 at 92.86 uL/sec
+	Dispensing 42.15 uL into F1 of Normalized plate on slot 3 at 92.86 uL/sec
+Transferring 30.0 from A1 of Diluent reservoir on slot 5 to A2 of Normalized plate on slot 3
+	Aspirating 30.0 uL from A1 of Diluent reservoir on slot 5 at 92.86 uL/sec
+	Dispensing 30.0 uL into A2 of Normalized plate on slot 3 at 92.86 uL/sec
+Transferring 34.28 from A1 of Diluent reservoir on slot 5 to C2 of Normalized plate on slot 3
+	Aspirating 34.28 uL from A1 of Diluent reservoir on slot 5 at 92.86 uL/sec
+	Dispensing 34.28 uL into C2 of Normalized plate on slot 3 at 92.86 uL/sec
+Transferring 24.36 from A1 of Diluent reservoir on slot 5 to D2 of Normalized plate on slot 3
+	Aspirating 24.36 uL from A1 of Diluent reservoir on slot 5 at 92.86 uL/sec
+	Dispensing 24.36 uL into D2 of Normalized plate on slot 3 at 92.86 uL/sec
+Transferring 41.27 from A1 of Diluent reservoir on slot 5 to E2 of Normalized plate on slot 3
+	Aspirating 41.27 uL from A1 of Diluent reservoir on slot 5 at 92.86 uL/sec
+	Dispensing 41.27 uL into E2 of Normalized plate on slot 3 at 92.86 uL/sec
+Transferring 43.41 from A1 of Diluent reservoir on slot 5 to H2 of Normalized plate on slot 3
+	Aspirating 43.41 uL from A1 of Diluent reservoir on slot 5 at 92.86 uL/sec
+	Dispensing 43.41 uL into H2 of Normalized plate on slot 3 at 92.86 uL/sec
+Dropping tip into Trash Bin on slot 12
+Dispensing diluent into 2 wells with p20
+Picking up tip from A1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 4
+Transferring 17.11 from A1 of Diluent reservoir on slot 5 to C1 of Normalized plate on slot 3
+	Aspirating 17.11 uL from A1 of Diluent reservoir on slot 5 at 7.56 uL/sec
+	Dispensing 17.11 uL into C1 of Normalized plate on slot 3 at 7.56 uL/sec
+Transferring 8.33 from A1 of Diluent reservoir on slot 5 to F2 of Normalized plate on slot 3
+	Aspirating 8.33 uL from A1 of Diluent reservoir on slot 5 at 7.56 uL/sec
+	Dispensing 8.33 uL into F2 of Normalized plate on slot 3 at 7.56 uL/sec
+Dropping tip into Trash Bin on slot 12
+DEMO-001: 11.76 uL from A1 -> A1 (+38.24 uL diluent, 42.5 ng/uL source)
+Transferring 11.76 from A1 of Source plate on slot 2 to A1 of Normalized plate on slot 3
+	Picking up tip from B1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 4
+	Aspirating 11.76 uL from A1 of Source plate on slot 2 at 7.56 uL/sec
+	Dispensing 11.76 uL into A1 of Normalized plate on slot 3 at 7.56 uL/sec
+	Mixing 3 times with a volume of 20.0 ul
+		Aspirating 20.0 uL from A1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into A1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from A1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into A1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from A1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into A1 of Normalized plate on slot 3 at 7.56 uL/sec
+	Dropping tip into Trash Bin on slot 12
+DEMO-002: 5.68 uL from B1 -> B1 (+44.32 uL diluent, 88.0 ng/uL source)
+Transferring 5.68 from B1 of Source plate on slot 2 to B1 of Normalized plate on slot 3
+	Picking up tip from C1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 4
+	Aspirating 5.68 uL from B1 of Source plate on slot 2 at 7.56 uL/sec
+	Dispensing 5.68 uL into B1 of Normalized plate on slot 3 at 7.56 uL/sec
+	Mixing 3 times with a volume of 20.0 ul
+		Aspirating 20.0 uL from B1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into B1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from B1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into B1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from B1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into B1 of Normalized plate on slot 3 at 7.56 uL/sec
+	Dropping tip into Trash Bin on slot 12
+DEMO-003: 32.89 uL from C1 -> C1 (+17.11 uL diluent, 15.2 ng/uL source)
+Transferring 32.89 from C1 of Source plate on slot 2 to C1 of Normalized plate on slot 3
+	Picking up tip from B1 of Opentrons OT-2 96 Tip Rack 300 µL on slot 1
+	Aspirating 32.89 uL from C1 of Source plate on slot 2 at 92.86 uL/sec
+	Dispensing 32.89 uL into C1 of Normalized plate on slot 3 at 92.86 uL/sec
+	Mixing 3 times with a volume of 25.0 ul
+		Aspirating 25.0 uL from C1 of Normalized plate on slot 3 at 92.86 uL/sec
+		Dispensing 25.0 uL into C1 of Normalized plate on slot 3 at 92.86 uL/sec
+		Aspirating 25.0 uL from C1 of Normalized plate on slot 3 at 92.86 uL/sec
+		Dispensing 25.0 uL into C1 of Normalized plate on slot 3 at 92.86 uL/sec
+		Aspirating 25.0 uL from C1 of Normalized plate on slot 3 at 92.86 uL/sec
+		Dispensing 25.0 uL into C1 of Normalized plate on slot 3 at 92.86 uL/sec
+	Dropping tip into Trash Bin on slot 12
+DEMO-004: 4.15 uL from D1 -> D1 (+45.85 uL diluent, 120.4 ng/uL source)
+Transferring 4.15 from D1 of Source plate on slot 2 to D1 of Normalized plate on slot 3
+	Picking up tip from D1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 4
+	Aspirating 4.15 uL from D1 of Source plate on slot 2 at 7.56 uL/sec
+	Dispensing 4.15 uL into D1 of Normalized plate on slot 3 at 7.56 uL/sec
+	Mixing 3 times with a volume of 20.0 ul
+		Aspirating 20.0 uL from D1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into D1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from D1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into D1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from D1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into D1 of Normalized plate on slot 3 at 7.56 uL/sec
+	Dropping tip into Trash Bin on slot 12
+DEMO-005: 50.0 uL from E1 -> E1 (+0.0 uL diluent, 10.1 ng/uL source)
+Transferring 50.0 from E1 of Source plate on slot 2 to E1 of Normalized plate on slot 3
+	Picking up tip from C1 of Opentrons OT-2 96 Tip Rack 300 µL on slot 1
+	Aspirating 50.0 uL from E1 of Source plate on slot 2 at 92.86 uL/sec
+	Dispensing 50.0 uL into E1 of Normalized plate on slot 3 at 92.86 uL/sec
+	Mixing 3 times with a volume of 25.0 ul
+		Aspirating 25.0 uL from E1 of Normalized plate on slot 3 at 92.86 uL/sec
+		Dispensing 25.0 uL into E1 of Normalized plate on slot 3 at 92.86 uL/sec
+		Aspirating 25.0 uL from E1 of Normalized plate on slot 3 at 92.86 uL/sec
+		Dispensing 25.0 uL into E1 of Normalized plate on slot 3 at 92.86 uL/sec
+		Aspirating 25.0 uL from E1 of Normalized plate on slot 3 at 92.86 uL/sec
+		Dispensing 25.0 uL into E1 of Normalized plate on slot 3 at 92.86 uL/sec
+	Dropping tip into Trash Bin on slot 12
+DEMO-006: 7.85 uL from F1 -> F1 (+42.15 uL diluent, 63.7 ng/uL source)
+Transferring 7.85 from F1 of Source plate on slot 2 to F1 of Normalized plate on slot 3
+	Picking up tip from E1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 4
+	Aspirating 7.85 uL from F1 of Source plate on slot 2 at 7.56 uL/sec
+	Dispensing 7.85 uL into F1 of Normalized plate on slot 3 at 7.56 uL/sec
+	Mixing 3 times with a volume of 20.0 ul
+		Aspirating 20.0 uL from F1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into F1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from F1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into F1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from F1 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into F1 of Normalized plate on slot 3 at 7.56 uL/sec
+	Dropping tip into Trash Bin on slot 12
+DEMO-009: 20.0 uL from A2 -> A2 (+30.0 uL diluent, 25.0 ng/uL source)
+Transferring 20.0 from A2 of Source plate on slot 2 to A2 of Normalized plate on slot 3
+	Picking up tip from F1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 4
+	Aspirating 20.0 uL from A2 of Source plate on slot 2 at 7.56 uL/sec
+	Dispensing 20.0 uL into A2 of Normalized plate on slot 3 at 7.56 uL/sec
+	Mixing 3 times with a volume of 20.0 ul
+		Aspirating 20.0 uL from A2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into A2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from A2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into A2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from A2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into A2 of Normalized plate on slot 3 at 7.56 uL/sec
+	Dropping tip into Trash Bin on slot 12
+DEMO-011: 15.72 uL from C2 -> C2 (+34.28 uL diluent, 31.8 ng/uL source)
+Transferring 15.72 from C2 of Source plate on slot 2 to C2 of Normalized plate on slot 3
+	Picking up tip from G1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 4
+	Aspirating 15.72 uL from C2 of Source plate on slot 2 at 7.56 uL/sec
+	Dispensing 15.72 uL into C2 of Normalized plate on slot 3 at 7.56 uL/sec
+	Mixing 3 times with a volume of 20.0 ul
+		Aspirating 20.0 uL from C2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into C2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from C2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into C2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from C2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into C2 of Normalized plate on slot 3 at 7.56 uL/sec
+	Dropping tip into Trash Bin on slot 12
+DEMO-012: 25.64 uL from D2 -> D2 (+24.36 uL diluent, 19.5 ng/uL source)
+Transferring 25.64 from D2 of Source plate on slot 2 to D2 of Normalized plate on slot 3
+	Picking up tip from D1 of Opentrons OT-2 96 Tip Rack 300 µL on slot 1
+	Aspirating 25.64 uL from D2 of Source plate on slot 2 at 92.86 uL/sec
+	Dispensing 25.64 uL into D2 of Normalized plate on slot 3 at 92.86 uL/sec
+	Mixing 3 times with a volume of 25.0 ul
+		Aspirating 25.0 uL from D2 of Normalized plate on slot 3 at 92.86 uL/sec
+		Dispensing 25.0 uL into D2 of Normalized plate on slot 3 at 92.86 uL/sec
+		Aspirating 25.0 uL from D2 of Normalized plate on slot 3 at 92.86 uL/sec
+		Dispensing 25.0 uL into D2 of Normalized plate on slot 3 at 92.86 uL/sec
+		Aspirating 25.0 uL from D2 of Normalized plate on slot 3 at 92.86 uL/sec
+		Dispensing 25.0 uL into D2 of Normalized plate on slot 3 at 92.86 uL/sec
+	Dropping tip into Trash Bin on slot 12
+DEMO-013: 8.73 uL from E2 -> E2 (+41.27 uL diluent, 57.3 ng/uL source)
+Transferring 8.73 from E2 of Source plate on slot 2 to E2 of Normalized plate on slot 3
+	Picking up tip from H1 of Opentrons OT-2 96 Tip Rack 20 µL on slot 4
+	Aspirating 8.73 uL from E2 of Source plate on slot 2 at 7.56 uL/sec
+	Dispensing 8.73 uL into E2 of Normalized plate on slot 3 at 7.56 uL/sec
+	Mixing 3 times with a volume of 20.0 ul
+		Aspirating 20.0 uL from E2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into E2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from E2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into E2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from E2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into E2 of Normalized plate on slot 3 at 7.56 uL/sec
+	Dropping tip into Trash Bin on slot 12
+DEMO-014: 41.67 uL from F2 -> F2 (+8.33 uL diluent, 12.0 ng/uL source)
+Transferring 41.67 from F2 of Source plate on slot 2 to F2 of Normalized plate on slot 3
+	Picking up tip from E1 of Opentrons OT-2 96 Tip Rack 300 µL on slot 1
+	Aspirating 41.67 uL from F2 of Source plate on slot 2 at 92.86 uL/sec
+	Dispensing 41.67 uL into F2 of Normalized plate on slot 3 at 92.86 uL/sec
+	Mixing 3 times with a volume of 25.0 ul
+		Aspirating 25.0 uL from F2 of Normalized plate on slot 3 at 92.86 uL/sec
+		Dispensing 25.0 uL into F2 of Normalized plate on slot 3 at 92.86 uL/sec
+		Aspirating 25.0 uL from F2 of Normalized plate on slot 3 at 92.86 uL/sec
+		Dispensing 25.0 uL into F2 of Normalized plate on slot 3 at 92.86 uL/sec
+		Aspirating 25.0 uL from F2 of Normalized plate on slot 3 at 92.86 uL/sec
+		Dispensing 25.0 uL into F2 of Normalized plate on slot 3 at 92.86 uL/sec
+	Dropping tip into Trash Bin on slot 12
+DEMO-016: 6.59 uL from H2 -> H2 (+43.41 uL diluent, 75.9 ng/uL source)
+Transferring 6.59 from H2 of Source plate on slot 2 to H2 of Normalized plate on slot 3
+	Picking up tip from A2 of Opentrons OT-2 96 Tip Rack 20 µL on slot 4
+	Aspirating 6.59 uL from H2 of Source plate on slot 2 at 7.56 uL/sec
+	Dispensing 6.59 uL into H2 of Normalized plate on slot 3 at 7.56 uL/sec
+	Mixing 3 times with a volume of 20.0 ul
+		Aspirating 20.0 uL from H2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into H2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from H2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into H2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Aspirating 20.0 uL from H2 of Normalized plate on slot 3 at 7.56 uL/sec
+		Dispensing 20.0 uL into H2 of Normalized plate on slot 3 at 7.56 uL/sec
+	Dropping tip into Trash Bin on slot 12
