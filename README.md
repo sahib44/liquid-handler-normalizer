@@ -1,67 +1,65 @@
-# Liquid-Handler Plate Normalizer
+# Plate normalization for the Opentrons OT-2
 
-A small automation project for the kind of work done in a sequencing or sample-prep core:
-take a plate of nucleic-acid samples with different concentrations and prepare a second plate
-where every sample sits at the same target concentration.
+[![Planner and OT-2 simulation](https://github.com/sahib44/liquid-handler-normalizer/actions/workflows/tests.yml/badge.svg)](https://github.com/sahib44/liquid-handler-normalizer/actions/workflows/tests.yml)
 
-A Python **planner** reads a CSV sample sheet, does the dilution math, flags anything that
-cannot be normalized safely, and writes an **Opentrons OT-2 protocol** with the plan embedded.
-The protocol is verified in the Opentrons simulator. It has **not** been run on a physical robot.
-The example data is synthetic.
+A Python tool for sequencing sample prep that turns a CSV of nucleic acid concentrations into a **reviewable worklist** and an **OT-2 protocol**. Every sample stays in the worklist, including the ones the planner excludes. A reviewer can trace each decision from the input sheet to the simulation log.
 
-## How it works
+![Synthetic 96-well plate with 12 included samples and four exceptions in B2, G1, G2 and H1](docs/demo-plate.svg)
 
-```
-samples.csv --> planner.py --> worklist_<name>.csv   (every sample, including flagged ones, and why)
-                          \--> protocol_<name>.py    (only the samples that passed all checks)
-```
+[Sample sheet](examples/samples.csv) · [Worklist](examples/worklist_demo.csv) · [Generated protocol](examples/protocol_demo.py) · [Simulator log](examples/simulation_log.txt)
 
-For each sample, `sample_uL = target x final_volume / concentration` and
-`diluent_uL = final_volume - sample_uL`. The destination well matches the source well, so the
-plate layout is preserved. Volumes up to 20 uL use the P20; larger volumes use the P300.
+## Three sample decisions
 
-## Run it
+The synthetic run targets **10 ng/µL in 50 µL**. The planner includes 12 of 16 samples, estimates **369.32 µL** of diluent and predicts **14 tips**. The simulator records 14 pickups and 14 drops.
+
+| Sample | What the planner found | What appears in the simulation |
+| --- | --- | --- |
+| DEMO-001 · A1 | The input concentration is 42.5 ng/µL. The worklist assigns 11.76 µL of sample and 38.24 µL of diluent. | [A1 maps to A1](examples/simulation_log.txt#L41-L45), preserving the plate layout. |
+| DEMO-005 · E1 | At 10.1 ng/µL, the calculated diluent falls below the 1 µL minimum. The worklist records an exception note. | [Included undiluted](examples/simulation_log.txt#L93). The planned concentration remains 1% above target. |
+| DEMO-010 · B2 | The measurement is blank. The worklist records `NO_CONCENTRATION`. | Excluded. The sample ID is absent from the protocol and log. |
+
+The planner hashes the original CSV with SHA-256. Compare the digest in the [protocol](examples/protocol_demo.py#L32-L38) with the [first log entry](examples/simulation_log.txt#L1) to check which input produced the run.
+
+## Software verification
+
+**35 tests passed** with Python 3.11 and Opentrons 8.8.2. The [GitHub Actions workflow](.github/workflows/tests.yml) runs the [test suite](tests/test_planner.py) on pushes and pull requests, then compares a fresh simulation with the published log.
+
+| Question | Evidence |
+| --- | --- |
+| Can a sample disappear during planning? | Tests reconcile all 16 IDs and well positions with the worklist, then compare the 12 included records with the embedded transfers. |
+| What happens to invalid data? | Tests cover duplicate IDs and wells, missing columns, invalid positions and nonnumeric measurements. A rejected sheet produces no new files. |
+| Can an excluded sample reach the simulator? | Tests check that all four flagged IDs are absent from the simulated run. |
+| Will a mismatched pipette assignment be caught? | A test deliberately changes an assignment and verifies that the simulator raises a range error. |
+| Can the example be reproduced? | Tests regenerate the worklist and protocol and compare both files byte for byte with the committed examples. |
+
+## Reproduce the demo
+
+From the repository root, use Python 3.11. The planner uses only the standard library.
 
 ```bash
-python -m venv venv && source venv/bin/activate
-pip install -r requirements.txt
-
-python planner.py examples/samples.csv --target 10 --final 50 --name demo --out-dir examples
-opentrons_simulate examples/protocol_demo.py
-pytest
+python3.11 planner.py examples/samples.csv --target 10 --final 50 --name demo --out-dir build
 ```
 
-Note: `opentrons==8.8.2` is pinned because newer releases (10.x) refuse to simulate OT-2 protocols.
+The command writes `build/worklist_demo.csv` and `build/protocol_demo.py`. To run the tests and simulator on macOS or Linux, use an isolated environment.
 
-Sample sheet columns: `sample_id`, `source_well`, `concentration_ng_ul`, and optionally
-`source_volume_ul`. Options: `--target` (ng/uL), `--final` (uL), `--strict` (non-zero exit if any
-sample is flagged).
+```bash
+python3.11 -m venv .venv
+source .venv/bin/activate
+python -m pip install -r requirements.txt
+python -m pytest -q
+opentrons_simulate build/protocol_demo.py > build/simulation_log.txt
+diff -u examples/simulation_log.txt build/simulation_log.txt
+```
 
-## Safeguards
+With only pytest installed, 32 checks run and the three simulator tests skip.
 
-| Check | What happens |
-|---|---|
-| Duplicate sample IDs or wells, invalid wells (not A1-H12), non-numeric values | Whole sheet rejected, with every problem listed at once |
-| Concentration below target | Flagged `TOO_DILUTE`, never pipetted |
-| Needs less than 1 uL of sample | Flagged `TOO_CONCENTRATED`, pre-dilution suggested |
-| No concentration measured | Flagged `NO_CONCENTRATION` |
-| Source well too low (includes 2 uL dead volume) | Flagged `LOW_SOURCE_VOLUME` |
-| Less than 1 uL of diluent would be needed | Sample transferred undiluted, with a note |
-| More diluent than the reservoir holds, or more than 94 samples | Run refused |
-| Volume outside the chosen pipette's range | Protocol raises an error before any liquid moves |
-| Traceability | New tip per sample, a comment logged for every transfer, and the sample sheet's SHA-256 recorded in the protocol |
+## Design and limits
 
-## Demo results
+- [The planner](planner.py) reads `sample_id`, `source_well`, `concentration_ng_ul` and optional `source_volume_ul`. It collects sheet errors before planning. Accepted sheets can contain up to 94 samples on a 96-well plate.
+- **Sample decisions** use the dilution equation `sample volume = target concentration × final volume / source concentration`. The planner rounds to two decimal places. It flags missing, below-target or overly concentrated inputs. It can check available volume only when the sheet supplies it.
+- [The protocol template](normalize_protocol.py) checks the assigned transfer volumes against the pipette ranges before transfers begin. It logs each included sample and its source and destination wells.
+- **Exit codes** allow batch processing. A completed export returns `0` by default. With `--strict`, a run with flags still writes both files and returns `1`. Sheet validation or planning errors return `2`.
 
-`examples/samples.csv` has 16 samples, including four deliberate problems. At a 10 ng/uL
-target in 50 uL, 12 samples are planned, 4 are flagged, and the simulator confirms 14 tips
-(12 sample tips plus one diluent tip per pipette). The full simulated run is in
-`examples/simulation_log.txt`.
+### Validation limits
 
-## Limitations and next steps
-
-- Not validated on hardware; real runs need liquid-class tuning, calibration, and QC.
-- OT-2 only. Opentrons Flex would need a different API setup.
-- Dispenses diluent into empty wells before sample; no liquid-height tracking.
-- Ideas: runtime-parameter CSV upload in the Opentrons app, per-run report export for a LIMS,
-  and a duplicate check against previously processed plates.
+This project uses synthetic data and software simulation. It has not been tested on a physical robot. The tests do not establish transfer accuracy, achieved concentrations, carryover performance or suitability for regulated use.

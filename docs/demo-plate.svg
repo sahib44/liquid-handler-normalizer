@@ -1,0 +1,149 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 960 390" width="960" height="390" role="img" aria-labelledby="title desc">
+  <title id="title">Synthetic plate review</title>
+  <desc id="desc">12 of 16 samples included. Wells B2, G1, G2 and H1 were excluded. Columns 3 through 12 are empty.</desc>
+  <rect width="960" height="390" rx="16" fill="#0c2438" />
+  <text x="30" y="38" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#4fdfbf" text-anchor="start" letter-spacing="2">SYNTHETIC PLATE</text>
+  <text x="534" y="38" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="700" fill="#4fdfbf" text-anchor="start" letter-spacing="2">SIMULATION REVIEW</text>
+  <path d="M500 28V362" stroke="#365369" />
+  <rect x="30" y="57" width="441" height="266" rx="12" fill="#14344b" />
+  <text x="85" y="83" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">1</text>
+  <text x="117" y="83" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">2</text>
+  <text x="149" y="83" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">3</text>
+  <text x="181" y="83" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">4</text>
+  <text x="213" y="83" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">5</text>
+  <text x="245" y="83" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">6</text>
+  <text x="277" y="83" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">7</text>
+  <text x="309" y="83" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">8</text>
+  <text x="341" y="83" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">9</text>
+  <text x="373" y="83" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">10</text>
+  <text x="405" y="83" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">11</text>
+  <text x="437" y="83" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">12</text>
+  <text x="53" y="109" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">A</text>
+  <circle cx="85" cy="104" r="10" fill="#4fdfbf" />
+  <circle cx="117" cy="104" r="10" fill="#4fdfbf" />
+  <circle cx="149" cy="104" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="181" cy="104" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="213" cy="104" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="245" cy="104" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="277" cy="104" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="309" cy="104" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="341" cy="104" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="373" cy="104" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="405" cy="104" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="437" cy="104" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <text x="53" y="137" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">B</text>
+  <circle cx="85" cy="132" r="10" fill="#4fdfbf" />
+  <rect x="107" y="122" width="20" height="20" rx="4" fill="#ffbd70" />
+  <path d="M113 128l8 8m0 -8l-8 8" stroke="#523111" stroke-width="2" stroke-linecap="round" />
+  <circle cx="149" cy="132" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="181" cy="132" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="213" cy="132" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="245" cy="132" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="277" cy="132" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="309" cy="132" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="341" cy="132" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="373" cy="132" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="405" cy="132" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="437" cy="132" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <text x="53" y="165" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">C</text>
+  <circle cx="85" cy="160" r="10" fill="#4fdfbf" />
+  <circle cx="117" cy="160" r="10" fill="#4fdfbf" />
+  <circle cx="149" cy="160" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="181" cy="160" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="213" cy="160" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="245" cy="160" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="277" cy="160" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="309" cy="160" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="341" cy="160" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="373" cy="160" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="405" cy="160" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="437" cy="160" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <text x="53" y="193" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">D</text>
+  <circle cx="85" cy="188" r="10" fill="#4fdfbf" />
+  <circle cx="117" cy="188" r="10" fill="#4fdfbf" />
+  <circle cx="149" cy="188" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="181" cy="188" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="213" cy="188" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="245" cy="188" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="277" cy="188" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="309" cy="188" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="341" cy="188" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="373" cy="188" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="405" cy="188" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="437" cy="188" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <text x="53" y="221" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">E</text>
+  <circle cx="85" cy="216" r="10" fill="#4fdfbf" />
+  <circle cx="117" cy="216" r="10" fill="#4fdfbf" />
+  <circle cx="149" cy="216" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="181" cy="216" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="213" cy="216" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="245" cy="216" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="277" cy="216" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="309" cy="216" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="341" cy="216" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="373" cy="216" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="405" cy="216" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="437" cy="216" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <text x="53" y="249" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">F</text>
+  <circle cx="85" cy="244" r="10" fill="#4fdfbf" />
+  <circle cx="117" cy="244" r="10" fill="#4fdfbf" />
+  <circle cx="149" cy="244" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="181" cy="244" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="213" cy="244" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="245" cy="244" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="277" cy="244" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="309" cy="244" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="341" cy="244" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="373" cy="244" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="405" cy="244" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="437" cy="244" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <text x="53" y="277" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">G</text>
+  <rect x="75" y="262" width="20" height="20" rx="4" fill="#ffbd70" />
+  <path d="M81 268l8 8m0 -8l-8 8" stroke="#523111" stroke-width="2" stroke-linecap="round" />
+  <rect x="107" y="262" width="20" height="20" rx="4" fill="#ffbd70" />
+  <path d="M113 268l8 8m0 -8l-8 8" stroke="#523111" stroke-width="2" stroke-linecap="round" />
+  <circle cx="149" cy="272" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="181" cy="272" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="213" cy="272" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="245" cy="272" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="277" cy="272" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="309" cy="272" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="341" cy="272" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="373" cy="272" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="405" cy="272" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="437" cy="272" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <text x="53" y="305" font-family="Arial, Helvetica, sans-serif" font-size="14" font-weight="600" fill="#a9c5d4" text-anchor="middle" letter-spacing="0">H</text>
+  <rect x="75" y="290" width="20" height="20" rx="4" fill="#ffbd70" />
+  <path d="M81 296l8 8m0 -8l-8 8" stroke="#523111" stroke-width="2" stroke-linecap="round" />
+  <circle cx="117" cy="300" r="10" fill="#4fdfbf" />
+  <circle cx="149" cy="300" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="181" cy="300" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="213" cy="300" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="245" cy="300" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="277" cy="300" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="309" cy="300" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="341" cy="300" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="373" cy="300" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="405" cy="300" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="437" cy="300" r="9" fill="none" stroke="#537389" stroke-width="1.2" />
+  <circle cx="44" cy="353" r="8" fill="#4fdfbf" />
+  <text x="61" y="359" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#eff7fc" text-anchor="start" letter-spacing="0">Included</text>
+  <rect x="183" y="345" width="16" height="16" rx="3" fill="#ffbd70" />
+  <text x="209" y="359" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#eff7fc" text-anchor="start" letter-spacing="0">Flagged</text>
+  <circle cx="333" cy="353" r="8" stroke="#7799ac" stroke-width="1.5" fill="none" />
+  <text x="352" y="359" font-family="Arial, Helvetica, sans-serif" font-size="16" font-weight="400" fill="#eff7fc" text-anchor="start" letter-spacing="0">Unused</text>
+  <text x="532" y="93" font-family="Arial, Helvetica, sans-serif" font-size="36" font-weight="700" fill="#eff7fc" text-anchor="start" letter-spacing="0">12 of 16 included</text>
+  <text x="534" y="125" font-family="Arial, Helvetica, sans-serif" font-size="19" font-weight="400" fill="#a9c5d4" text-anchor="start" letter-spacing="0">4 samples excluded from the protocol</text>
+  <path d="M534 151h392" stroke="#365369" />
+  <text x="534" y="184" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffbd70" text-anchor="start" letter-spacing="0">B2</text>
+  <text x="593" y="184" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#eff7fc" text-anchor="start" letter-spacing="0">Missing concentration</text>
+  <path d="M534 204h392" stroke="#365369" />
+  <text x="534" y="237" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffbd70" text-anchor="start" letter-spacing="0">G1</text>
+  <text x="593" y="237" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#eff7fc" text-anchor="start" letter-spacing="0">Below target</text>
+  <path d="M534 257h392" stroke="#365369" />
+  <text x="534" y="290" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffbd70" text-anchor="start" letter-spacing="0">G2</text>
+  <text x="593" y="290" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#eff7fc" text-anchor="start" letter-spacing="0">Insufficient source volume</text>
+  <path d="M534 310h392" stroke="#365369" />
+  <text x="534" y="343" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="700" fill="#ffbd70" text-anchor="start" letter-spacing="0">H1</text>
+  <text x="593" y="343" font-family="Arial, Helvetica, sans-serif" font-size="18" font-weight="400" fill="#eff7fc" text-anchor="start" letter-spacing="0">Below transfer minimum</text>
+</svg>
